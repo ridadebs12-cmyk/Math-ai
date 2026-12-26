@@ -1,0 +1,8 @@
+{
+  "appId": "ma.mathdarija.app",
+  "appName": "MathDarija",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

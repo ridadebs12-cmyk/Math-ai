@@ -1,0 +1,6 @@
+{
+  "name": "MathDarija",
+  "description": "Fhem l'math b darija bla tsjil dokhol. Sowl b text wla b sora w khod char7 khatwa b khatwa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
